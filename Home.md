@@ -27,10 +27,15 @@ The Prototype Design Pattern is used to create duplicates of an existing object,
    ```bash
    git clone https://github.com/Jodansky/prototype-design-pattern.git
    cd prototype-design-pattern
+   ```
 2. **Compile the Java files**
+   ```bash
    javac Animal.java Sheep.java Cow.java CloneFactory.java TestCloning.java
+   ```
 3. **Run the TestCloning class**
+   ```bash
    java TestCloning
+   ```
 
 
 ## Special thanks to:
